@@ -579,8 +579,8 @@ def globe():
         mx, my = (home[0] + x) / 2, min(home[1], y) - 70
         path = f"M{home[0]} {home[1]} Q{mx} {my} {x} {y}"
         routes.append(f"""
-    <path d="{path}" fill="none" stroke="url(#route)" stroke-width="2" stroke-dasharray="6 300" stroke-linecap="round">
-      <animate attributeName="stroke-dashoffset" values="306;0" dur="2.4s" begin="{d}s" repeatCount="indefinite"/>
+    <path d="{path}" fill="none" stroke="url(#route)" stroke-width="2.5" stroke-dasharray="40 300" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="340;0" dur="2.4s" begin="{d}s" repeatCount="indefinite"/>
     </path>
     <path d="{path}" fill="none" stroke="{VIOLET}" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 4"/>
     <circle cx="{x}" cy="{y}" r="4" fill="{PINK}"/>
