@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Let's build something together">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .75; } 50% { opacity: 1; } }
+  </style>
+  <path fill="url(#g)" fill-opacity="0.35">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 20 Q 225 0 450 20 T 900 20 V0 H0Z;M0 20 Q 225 45 450 20 T 900 20 V0 H0Z;M0 20 Q 225 0 450 20 T 900 20 V0 H0Z"/>
+  </path>
+  <text x="450" y="85" text-anchor="middle" class="t" font-size="28" font-weight="700" fill="url(#g)">Let's build something great together.</text>
+</svg>

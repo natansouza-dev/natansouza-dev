@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Natan Souza - Full Stack Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#111a3a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="900" height="260" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade 1s ease-out forwards; }
+    .d1 { animation-delay: .2s; } .d2 { animation-delay: .7s; }
+    @keyframes fade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .dot { animation: float 6s ease-in-out infinite; }
+    .dot:nth-of-type(2) { animation-delay: -2s; } .dot:nth-of-type(3) { animation-delay: -4s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+    .role { opacity: 0; animation: cycle 12s infinite; }
+    .r2 { animation-delay: 4s; } .r3 { animation-delay: 8s; }
+    @keyframes cycle { 0% { opacity: 0; } 3% { opacity: 1; } 30% { opacity: 1; } 33% { opacity: 0; } 100% { opacity: 0; } }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="900" height="260" fill="url(#bg)"/>
+    <g opacity="0.5">
+      <circle class="dot" cx="780" cy="60" r="70" fill="#38bdf8" fill-opacity="0.12"/>
+      <circle class="dot" cx="840" cy="190" r="45" fill="#a78bfa" fill-opacity="0.15"/>
+      <circle class="dot" cx="680" cy="150" r="28" fill="#f472b6" fill-opacity="0.15"/>
+    </g>
+    <path fill="url(#wave)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0 215 Q 225 175 450 215 T 900 215 V260 H0Z;
+                M0 215 Q 225 245 450 215 T 900 215 V260 H0Z;
+                M0 215 Q 225 175 450 215 T 900 215 V260 H0Z"/>
+    </path>
+    <text x="60" y="72" class="mono fade" font-size="16" fill="#64748b">&lt;hello world /&gt;</text>
+    <text x="58" y="130" class="sans fade d1" font-size="54" font-weight="800" fill="url(#name)">Natan Souza</text>
+    <g class="mono" font-size="22" fill="#e2e8f0">
+      <clipPath id="c1"><rect x="60" y="150" height="40" width="640"><animate attributeName="width" values="0;640;640" keyTimes="0;0.15;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+      <clipPath id="c2"><rect x="60" y="150" height="40" width="640"><animate attributeName="width" values="0;640;640" keyTimes="0;0.15;1" dur="12s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+      <clipPath id="c3"><rect x="60" y="150" height="40" width="640"><animate attributeName="width" values="0;640;640" keyTimes="0;0.15;1" dur="12s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="60" y="178" class="role" clip-path="url(#c1)">&gt; Full Stack Web Developer_</text>
+      <text x="60" y="178" class="role r2" clip-path="url(#c2)">&gt; Websites for small businesses_</text>
+      <text x="60" y="178" class="role r3" clip-path="url(#c3)">&gt; React | PHP | Python | MySQL_</text>
+    </g>
+  </g>
+</svg>
