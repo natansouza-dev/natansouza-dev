@@ -72,17 +72,25 @@
 <br>
 
 <h2 align="center">Featured projects</h2>
-<p align="center"><i>New portfolio projects are being built right now. Check back soon.</i></p>
 
-<table align="center">
+<table>
   <tr>
-    <th>Project</th><th>What it is</th><th>Status</th>
-  </tr>
-  <tr>
-    <td>Restaurant website</td><td>Menu, location and online reservations</td><td>In progress</td>
-  </tr>
-  <tr>
-    <td>Clinic website</td><td>Services, team and appointment booking</td><td>In progress</td>
+    <td width="50%" valign="top">
+      <a href="https://natansouza-dev.github.io/fogo-lento/"><img src="./assets/projects/fogo-lento.jpg" alt="Fogo Lento restaurant website preview"></a>
+      <h3>Fogo Lento</h3>
+      Website for a Brazilian grill restaurant: animated hero with floating embers, tabbed menu, table reservations with validation and an embedded map.
+      <br><br>
+      <a href="https://natansouza-dev.github.io/fogo-lento/"><b>Live demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/natansouza-dev/fogo-lento"><b>Code</b></a>
+      <br><sub>HTML . CSS . JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://natansouza-dev.github.io/lumen-dental/"><img src="./assets/projects/lumen-dental.jpg" alt="Lumen Dental clinic website preview"></a>
+      <h3>Lumen Dental</h3>
+      Website for a dental clinic with online booking: pick a service, a date and an open time slot. Includes a live "next available" badge and an FAQ.
+      <br><br>
+      <a href="https://natansouza-dev.github.io/lumen-dental/"><b>Live demo</b></a> &nbsp;|&nbsp; <a href="https://github.com/natansouza-dev/lumen-dental"><b>Code</b></a>
+      <br><sub>HTML . CSS . JavaScript</sub>
+    </td>
   </tr>
 </table>
 
