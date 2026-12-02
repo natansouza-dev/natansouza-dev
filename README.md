@@ -1,101 +1,55 @@
-<a href="mailto:work.natansouza@gmail.com">
-  <img src="./assets/hero.svg" alt="Natan Souza - Full Stack Web Developer. Available for projects." width="100%">
-</a>
+<img src="./assets/header.svg" alt="Natan Souza. I build websites and small web systems for businesses that want to look good online, and actually get customers from it." width="100%">
 
-<p align="center">
-  <a href="mailto:work.natansouza@gmail.com"><img src="https://img.shields.io/badge/Email-work.natansouza%40gmail.com-070b17?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=0b1020" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20work-070b17?style=for-the-badge&logo=googleearth&logoColor=a78bfa&labelColor=0b1020" alt="Open to remote work">
-  <img src="https://img.shields.io/badge/Time%20zone-UTC--4-070b17?style=for-the-badge&logo=clockify&logoColor=f472b6&labelColor=0b1020" alt="Time zone UTC-4">
-</p>
+### 01 / Hi
 
-<br>
+I'm Natan, a web developer from Brazil with 2 years of experience.
 
-<h2 align="center">From an idea to a live website</h2>
-<p align="center">I write clean, modern code and ship it to production. This is what that looks like.</p>
+Most of my work is for small businesses: restaurants, clinics, shops, service companies. People who are great at what they do but don't have the time (or the patience) to fight with website builders. I take care of the website so they can take care of the business.
 
-<img src="./assets/editor.svg" alt="A code editor typing a React component while a live website preview builds itself and gets deployed" width="100%">
-
-<br><br>
-
-<h2 align="center">What I can build for you</h2>
-
-<img src="./assets/services.svg" alt="Services: business websites, landing pages, web systems and redesigns" width="100%">
-
-<br><br>
-
-<h2 align="center">How I work</h2>
-<p align="center">Fixed price. Clear deadline. Regular progress updates. One round of revisions included.</p>
-
-<img src="./assets/process.svg" alt="Four steps: Discovery, Design, Build, Launch" width="100%">
-
-<br><br>
-
-<h2 align="center">Tech stack</h2>
-
-<img src="./assets/orbit.svg" alt="Tech stack orbiting: React, JavaScript, HTML5, CSS3, PHP, Python, MySQL, Git, GitHub, Vercel" width="100%">
-
-<br><br>
-
-<h2 align="center">Why clients work with me</h2>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Clear communication</h4>
-      I reply within 24 hours and send short progress updates, so you always know where your project stands.
-    </td>
-    <td width="50%" valign="top">
-      <h4>Your time zone, almost</h4>
-      Brazil (UTC-4) overlaps with US business hours, so we can talk in real time.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>No surprises</h4>
-      Fixed price and a written scope before I start. You pay for results, not hours.
-    </td>
-    <td width="50%" valign="top">
-      <h4>Built to last</h4>
-      Mobile-first, accessible and fast-loading pages, with clean code that is easy to maintain.
-    </td>
-  </tr>
-</table>
+I keep things simple. You get one clear price, a real deadline, and updates without having to ask for them.
 
 <br>
 
-<h2 align="center">Featured projects</h2>
-<p align="center"><i>New portfolio projects are being built right now. Check back soon.</i></p>
+### 02 / What I build
 
-<table align="center">
-  <tr>
-    <th>Project</th><th>What it is</th><th>Status</th>
-  </tr>
-  <tr>
-    <td>Restaurant website</td><td>Menu, location and online reservations</td><td>In progress</td>
-  </tr>
-  <tr>
-    <td>Clinic website</td><td>Services, team and appointment booking</td><td>In progress</td>
-  </tr>
-</table>
+<img src="./assets/ticker.svg" alt="Websites, landing pages, web systems, redesigns, booking forms, admin panels" width="100%">
+
+- **Websites** for businesses that need to show up on Google and look trustworthy on a phone.
+- **Landing pages** for one product, one service or one campaign.
+- **Small web systems** like booking, registrations and simple admin panels.
+- **Redesigns** for sites that still look like 2012.
 
 <br>
 
-<h2 align="center">Let's work together</h2>
-<p align="center">Have a project in mind? Tell me about it in a short email and I'll get back to you within 24 hours.</p>
+### 03 / Pricing
 
-<p align="center">
-  <a href="mailto:work.natansouza@gmail.com?subject=New%20project">
-    <img src="./assets/cta.svg" alt="Start a project - send me an email" width="380">
-  </a>
-</p>
+<img src="./assets/receipt.svg" alt="Website package from USD 500: custom design, up to 5 pages, works on phones, contact form, Google Maps, basic SEO setup, 1 round of changes, delivery in about 2 weeks. 50% upfront, 50% on delivery. Domain and hosting not included." width="100%">
 
-<details>
-  <summary><b>Liked this profile? See how it was made</b></summary>
-  <br>
-  Every animation on this page is hand-crafted SVG: no GIFs, no external services, nothing that can go offline.
-  All assets are generated by a single Python script in <a href="./scripts/generate.py"><code>scripts/generate.py</code></a>,
-  using CSS keyframes and SMIL. The CSS animations respect <code>prefers-reduced-motion</code>.
-  Feel free to take a look.
-</details>
+<br>
 
-<img src="./assets/footer.svg" alt="Let's build something great together. Thanks for visiting." width="100%">
+### 04 / Tools
+
+```
+front-end    React, JavaScript, HTML, CSS
+back-end     PHP, Python
+database     MySQL
+everyday     Git, GitHub, VS Code
+```
+
+<br>
+
+### 05 / Work
+
+I'm building my first two portfolio projects right now: a restaurant site and a clinic site. They'll be here, with live links and source code, as soon as they're done.
+
+<br>
+
+### 06 / Say hi
+
+The easiest way to reach me is email: **[work.natansouza@gmail.com](mailto:work.natansouza@gmail.com)**
+
+Tell me what your business does and what you need. I usually reply within a day. I'm in UTC-4, which is one hour behind New York, so US clients can reach me during their working hours.
+
+<br>
+
+<sub>The graphics on this page are plain SVG files, made with a small Python script in <a href="./scripts/generate.py">scripts/generate.py</a>.</sub>

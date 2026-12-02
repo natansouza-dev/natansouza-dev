@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-label="Websites, landing pages, web systems, redesigns, booking forms, admin panels">
+  <style>
+    .run { animation: run 28s linear infinite; }
+    @keyframes run { to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="900" height="54" fill="#141414"/>
+  <g class="run">
+    <text y="34" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f3efe6" letter-spacing="1" xml:space="preserve"><tspan>WEBSITES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>LANDING PAGES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEB SYSTEMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>REDESIGNS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>BOOKING FORMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>ADMIN PANELS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEBSITES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>LANDING PAGES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEB SYSTEMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>REDESIGNS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>BOOKING FORMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>ADMIN PANELS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEBSITES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>LANDING PAGES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEB SYSTEMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>REDESIGNS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>BOOKING FORMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>ADMIN PANELS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEBSITES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>LANDING PAGES</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>WEB SYSTEMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>REDESIGNS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>BOOKING FORMS</tspan><tspan fill="#ff4f1a">  *  </tspan><tspan>ADMIN PANELS</tspan><tspan fill="#ff4f1a">  *  </tspan></text>
+  </g>
+</svg>

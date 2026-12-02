@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Natan Souza. I build websites and small web systems for businesses that want to look good online.">
+  <title>Natan Souza, web developer</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+  <style>
+    .draw { stroke-dasharray: 420; stroke-dashoffset: 420; animation: draw 1.4s .8s cubic-bezier(.6,0,.2,1) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="900" height="420" fill="#f3efe6"/>
+  <rect width="900" height="420" fill="#f3efe6" filter="url(#grain)"/>
+
+  <!-- top rule -->
+  <g font-family="'IBM Plex Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="12" fill="#141414" letter-spacing="1">
+    <text x="48" y="48">NATAN SOUZA</text>
+    <text x="300" y="48">WEB DEVELOPER</text>
+    <text x="560" y="48">BRAZIL / UTC-4</text>
+    <text x="852" y="48" text-anchor="end">N&#186; 001</text>
+  </g>
+  <line x1="48" x2="852" y1="62" y2="62" stroke="#141414"/>
+
+  <!-- name -->
+  <text x="42" y="196" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="128" font-weight="800" fill="#141414" letter-spacing="-6">Natan</text>
+  <text x="42" y="306" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="128" font-weight="800" fill="#141414" letter-spacing="-6">Souza<tspan fill="#ff4f1a">.</tspan></text>
+
+  <!-- intro, right column -->
+  <g font-family="Georgia,'Times New Roman',serif" font-size="21" fill="#141414">
+    <text x="560" y="134">I build websites and small</text>
+    <text x="560" y="162">web systems for businesses</text>
+    <text x="560" y="190">that want to</text>
+    <text x="560" y="218"><tspan font-style="italic">look good</tspan> online, and</text>
+    <text x="560" y="246">actually get customers</text>
+    <text x="560" y="274">from it.</text>
+  </g>
+  <path class="draw" d="M558 226 C 584 232, 620 222, 650 229" fill="none" stroke="#ff4f1a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- bottom rule -->
+  <line x1="48" x2="852" y1="352" y2="352" stroke="#141414"/>
+  <g font-family="'IBM Plex Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="12" fill="#141414" letter-spacing="1">
+    <rect x="48" y="372" width="9" height="9" fill="#ff4f1a" class="blink"/>
+    <text x="66" y="381">TAKING NEW PROJECTS</text>
+    <text x="852" y="381" text-anchor="end" fill="#8a857a">REACT / PHP / PYTHON / MYSQL</text>
+  </g>
+</svg>
