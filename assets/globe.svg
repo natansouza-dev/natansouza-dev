@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Rotating globe with routes from Brazil to the USA, Canada, Europe and Australia">
+  <title>Working worldwide</title>
+  <defs>
+    <linearGradient id="route" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="600" y2="0"><stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+    <radialGradient id="sphere" cx="40%" cy="35%"><stop offset="0%" stop-color="#1e1b4b"/><stop offset="100%" stop-color="#070b17"/></radialGradient>
+    <radialGradient id="halo"><stop offset="70%" stop-color="#38bdf8" stop-opacity="0"/><stop offset="85%" stop-color="#38bdf8" stop-opacity="0.25"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect width="900" height="440" rx="20" fill="#070b17" stroke="#1e293b"/>
+  <circle cx="450" cy="225" r="200" fill="url(#halo)">
+    <animate attributeName="r" values="194;206;194" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="225" r="160" fill="url(#sphere)" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <g stroke="#38bdf8" stroke-opacity="0.22">
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-0.00s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-0.67s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-1.33s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-2.67s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-3.33s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-4.00s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-4.67s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-5.33s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-6.00s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-6.67s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse>
+    <ellipse cx="450" cy="225" ry="160" rx="160" fill="none">
+      <animate attributeName="rx" values="160;0;160" dur="8s" begin="-7.33s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+    </ellipse><ellipse cx="450" cy="86.43593539448983" rx="80.0" ry="9.6" fill="none"/><ellipse cx="450" cy="145.0" rx="138.6" ry="16.6" fill="none"/><ellipse cx="450" cy="225.0" rx="160.0" ry="19.2" fill="none"/><ellipse cx="450" cy="305.0" rx="138.6" ry="16.6" fill="none"/><ellipse cx="450" cy="363.56406460551017" rx="80.0" ry="9.6" fill="none"/></g>
+  
+    <path d="M440 305 Q410.0 85 380 155" fill="none" stroke="url(#route)" stroke-width="2" stroke-dasharray="6 300" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="306;0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+    </path>
+    <path d="M440 305 Q410.0 85 380 155" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="380" cy="155" r="4" fill="#f472b6"/>
+    <circle cx="380" cy="155" r="4" fill="none" stroke="#f472b6" stroke-width="2">
+      <animate attributeName="r" values="4;16" dur="2s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="2s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="390" y="147" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#e2e8f0">USA</text>
+    <path d="M440 305 Q425.0 40 410 110" fill="none" stroke="url(#route)" stroke-width="2" stroke-dasharray="6 300" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="306;0" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M440 305 Q425.0 40 410 110" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="410" cy="110" r="4" fill="#f472b6"/>
+    <circle cx="410" cy="110" r="4" fill="none" stroke="#f472b6" stroke-width="2">
+      <animate attributeName="r" values="4;16" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="420" y="102" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#e2e8f0">Canada</text>
+    <path d="M440 305 Q475.0 70 510 140" fill="none" stroke="url(#route)" stroke-width="2" stroke-dasharray="6 300" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="306;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M440 305 Q475.0 70 510 140" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="510" cy="140" r="4" fill="#f472b6"/>
+    <circle cx="510" cy="140" r="4" fill="none" stroke="#f472b6" stroke-width="2">
+      <animate attributeName="r" values="4;16" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="520" y="132" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#e2e8f0">Europe</text>
+    <path d="M440 305 Q505.0 195 570 265" fill="none" stroke="url(#route)" stroke-width="2" stroke-dasharray="6 300" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="306;0" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M440 305 Q505.0 195 570 265" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="570" cy="265" r="4" fill="#f472b6"/>
+    <circle cx="570" cy="265" r="4" fill="none" stroke="#f472b6" stroke-width="2">
+      <animate attributeName="r" values="4;16" dur="2s" begin="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="2s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="580" y="257" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#e2e8f0">Australia</text>
+  <circle cx="440" cy="305" r="6" fill="#4ade80"/>
+  <circle cx="440" cy="305" r="6" fill="none" stroke="#4ade80" stroke-width="2">
+    <animate attributeName="r" values="6;22" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="426" y="327" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#4ade80">Brazil (me)</text>
+  <text x="30" y="44" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#e2e8f0">Remote. Worldwide.</text>
+  <text x="30" y="68" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#64748b">// from Brazil to wherever your business is</text>
+</svg>

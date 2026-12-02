@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="Natan Souza, Full Stack Web Developer">
+  <title>Natan Souza - Full Stack Web Developer</title>
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+    <linearGradient id="hline" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070b17" stop-opacity="1"/><stop offset="100%" stop-color="#070b17" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+    <clipPath id="frame"><rect width="900" height="380" rx="20"/></clipPath>
+    <clipPath id="gl1"><rect x="0" y="100" width="900" height="12"><animate attributeName="y" values="100;128;92;140;110;100" dur="3s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+    <clipPath id="gl2"><rect x="0" y="120" width="900" height="9"><animate attributeName="y" values="132;96;118;104;138;132" dur="2.6s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+    <clipPath id="floor"><rect y="250" width="900" height="130"/></clipPath>
+  </defs>
+  <style>
+    @keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-10px,-14px); } }
+    @keyframes pulse { 0% { r: 4; opacity: .9; } 100% { r: 14; opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+    .ring { animation: pulse 1.8s ease-out infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .g1 { animation: g1 3s steps(1) infinite; } .g2 { animation: g2 2.6s steps(1) infinite; }
+    @keyframes g1 { 0%,86%,100% { opacity: 0; transform: none; } 88% { opacity: .9; transform: translate(-5px,0); } 92% { opacity: .9; transform: translate(4px,0); } 95% { opacity: .9; transform: translate(-2px,0); } }
+    @keyframes g2 { 0%,80%,100% { opacity: 0; transform: none; } 82% { opacity: .9; transform: translate(6px,0); } 87% { opacity: .9; transform: translate(-4px,0); } }
+    .star { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="380" fill="#070b17"/>
+
+    <!-- aurora -->
+    <g filter="url(#blur)" opacity="0.55">
+      <circle cx="200" cy="90" r="140" fill="#38bdf8">
+        <animateTransform attributeName="transform" type="translate" values="0 0;120 40;0 0" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="650" cy="60" r="150" fill="#a78bfa">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-140 50;0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="480" cy="200" r="110" fill="#f472b6" opacity="0.7">
+        <animateTransform attributeName="transform" type="translate" values="0 0;80 -60;0 0" dur="14s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <rect width="900" height="380" fill="#070b17" opacity="0.35"/>
+    <circle class="star" cx="664" cy="36" r="0.8" fill="#fff" style="animation-delay:-2.22s;animation-duration:2.7s"/><circle class="star" cx="152" cy="196" r="0.8" fill="#fff" style="animation-delay:-2.03s;animation-duration:4.7s"/><circle class="star" cx="99" cy="159" r="1.6" fill="#fff" style="animation-delay:-0.10s;animation-duration:2.3s"/><circle class="star" cx="248" cy="137" r="0.8" fill="#fff" style="animation-delay:-1.68s;animation-duration:4.1s"/><circle class="star" cx="728" cy="147" r="1.6" fill="#fff" style="animation-delay:-0.66s;animation-duration:3.8s"/><circle class="star" cx="838" cy="230" r="0.8" fill="#fff" style="animation-delay:-2.28s;animation-duration:2.5s"/><circle class="star" cx="442" cy="95" r="1.3" fill="#fff" style="animation-delay:-0.47s;animation-duration:4.9s"/><circle class="star" cx="354" cy="34" r="0.8" fill="#fff" style="animation-delay:-1.14s;animation-duration:3.1s"/><circle class="star" cx="362" cy="162" r="1.3" fill="#fff" style="animation-delay:-2.42s;animation-duration:4.2s"/><circle class="star" cx="559" cy="39" r="1.6" fill="#fff" style="animation-delay:-0.24s;animation-duration:2.9s"/><circle class="star" cx="653" cy="166" r="1.3" fill="#fff" style="animation-delay:-1.73s;animation-duration:4.1s"/><circle class="star" cx="56" cy="177" r="1" fill="#fff" style="animation-delay:-2.32s;animation-duration:5.0s"/><circle class="star" cx="885" cy="67" r="0.8" fill="#fff" style="animation-delay:-1.14s;animation-duration:3.4s"/><circle class="star" cx="864" cy="101" r="1" fill="#fff" style="animation-delay:-1.11s;animation-duration:2.6s"/><circle class="star" cx="283" cy="187" r="0.8" fill="#fff" style="animation-delay:-1.83s;animation-duration:2.5s"/><circle class="star" cx="756" cy="70" r="1" fill="#fff" style="animation-delay:-1.39s;animation-duration:2.8s"/><circle class="star" cx="665" cy="184" r="1" fill="#fff" style="animation-delay:-2.05s;animation-duration:4.5s"/><circle class="star" cx="804" cy="22" r="1" fill="#fff" style="animation-delay:-2.47s;animation-duration:4.4s"/><circle class="star" cx="420" cy="76" r="0.8" fill="#fff" style="animation-delay:-0.63s;animation-duration:4.8s"/><circle class="star" cx="745" cy="88" r="1" fill="#fff" style="animation-delay:-1.97s;animation-duration:3.2s"/><circle class="star" cx="668" cy="125" r="1" fill="#fff" style="animation-delay:-0.79s;animation-duration:2.7s"/><circle class="star" cx="584" cy="145" r="1.3" fill="#fff" style="animation-delay:-2.24s;animation-duration:3.3s"/><circle class="star" cx="607" cy="110" r="1.3" fill="#fff" style="animation-delay:-0.66s;animation-duration:5.0s"/><circle class="star" cx="531" cy="134" r="0.8" fill="#fff" style="animation-delay:-2.27s;animation-duration:4.6s"/><circle class="star" cx="166" cy="168" r="1" fill="#fff" style="animation-delay:-2.38s;animation-duration:3.3s"/><circle class="star" cx="75" cy="106" r="1.6" fill="#fff" style="animation-delay:-1.79s;animation-duration:3.4s"/><circle class="star" cx="267" cy="149" r="0.8" fill="#fff" style="animation-delay:-2.04s;animation-duration:2.3s"/><circle class="star" cx="559" cy="200" r="1.3" fill="#fff" style="animation-delay:-2.31s;animation-duration:3.0s"/><circle class="star" cx="310" cy="119" r="1" fill="#fff" style="animation-delay:-1.36s;animation-duration:4.9s"/><circle class="star" cx="746" cy="75" r="1" fill="#fff" style="animation-delay:-1.52s;animation-duration:2.3s"/><circle class="star" cx="650" cy="84" r="1" fill="#fff" style="animation-delay:-0.46s;animation-duration:4.3s"/><circle class="star" cx="562" cy="207" r="0.8" fill="#fff" style="animation-delay:-1.80s;animation-duration:3.5s"/><circle class="star" cx="124" cy="100" r="1.3" fill="#fff" style="animation-delay:-0.72s;animation-duration:2.7s"/><circle class="star" cx="590" cy="28" r="0.8" fill="#fff" style="animation-delay:-2.20s;animation-duration:4.4s"/><circle class="star" cx="788" cy="144" r="1" fill="#fff" style="animation-delay:-0.39s;animation-duration:3.4s"/><circle class="star" cx="572" cy="50" r="1.3" fill="#fff" style="animation-delay:-1.58s;animation-duration:3.8s"/><circle class="star" cx="226" cy="146" r="1" fill="#fff" style="animation-delay:-2.14s;animation-duration:3.2s"/><circle class="star" cx="697" cy="174" r="1.3" fill="#fff" style="animation-delay:-1.31s;animation-duration:3.6s"/><circle class="star" cx="133" cy="71" r="1" fill="#fff" style="animation-delay:-0.19s;animation-duration:2.1s"/><circle class="star" cx="577" cy="66" r="1" fill="#fff" style="animation-delay:-0.02s;animation-duration:4.1s"/><circle class="star" cx="70" cy="66" r="0.8" fill="#fff" style="animation-delay:-2.72s;animation-duration:4.6s"/><circle class="star" cx="82" cy="139" r="1" fill="#fff" style="animation-delay:-0.84s;animation-duration:3.5s"/><circle class="star" cx="562" cy="41" r="1.6" fill="#fff" style="animation-delay:-0.73s;animation-duration:3.4s"/><circle class="star" cx="426" cy="56" r="0.8" fill="#fff" style="animation-delay:-0.29s;animation-duration:3.3s"/><circle class="star" cx="443" cy="113" r="1.6" fill="#fff" style="animation-delay:-2.59s;animation-duration:2.2s"/><circle class="star" cx="679" cy="173" r="0.8" fill="#fff" style="animation-delay:-0.18s;animation-duration:4.2s"/><circle class="star" cx="829" cy="228" r="0.8" fill="#fff" style="animation-delay:-0.75s;animation-duration:2.6s"/><circle class="star" cx="469" cy="43" r="1.6" fill="#fff" style="animation-delay:-0.55s;animation-duration:3.4s"/><circle class="star" cx="87" cy="121" r="0.8" fill="#fff" style="animation-delay:-0.15s;animation-duration:5.0s"/><circle class="star" cx="866" cy="11" r="0.8" fill="#fff" style="animation-delay:-2.78s;animation-duration:4.5s"/><circle class="star" cx="180" cy="112" r="1.6" fill="#fff" style="animation-delay:-1.44s;animation-duration:4.6s"/><circle class="star" cx="70" cy="50" r="1.6" fill="#fff" style="animation-delay:-0.01s;animation-duration:3.2s"/><circle class="star" cx="812" cy="208" r="1.6" fill="#fff" style="animation-delay:-0.86s;animation-duration:4.1s"/><circle class="star" cx="758" cy="208" r="1.6" fill="#fff" style="animation-delay:-0.46s;animation-duration:2.9s"/><circle class="star" cx="69" cy="156" r="0.8" fill="#fff" style="animation-delay:-2.24s;animation-duration:2.2s"/><circle class="star" cx="608" cy="130" r="1" fill="#fff" style="animation-delay:-0.17s;animation-duration:3.5s"/><circle class="star" cx="881" cy="55" r="0.8" fill="#fff" style="animation-delay:-1.79s;animation-duration:4.0s"/><circle class="star" cx="250" cy="111" r="0.8" fill="#fff" style="animation-delay:-2.82s;animation-duration:3.7s"/><circle class="star" cx="602" cy="160" r="0.8" fill="#fff" style="animation-delay:-1.86s;animation-duration:3.3s"/><circle class="star" cx="607" cy="152" r="1.3" fill="#fff" style="animation-delay:-2.80s;animation-duration:2.6s"/><circle class="star" cx="743" cy="88" r="1" fill="#fff" style="animation-delay:-0.80s;animation-duration:2.4s"/><circle class="star" cx="670" cy="84" r="1.6" fill="#fff" style="animation-delay:-0.95s;animation-duration:4.3s"/><circle class="star" cx="84" cy="10" r="1.6" fill="#fff" style="animation-delay:-1.86s;animation-duration:3.7s"/><circle class="star" cx="112" cy="26" r="1" fill="#fff" style="animation-delay:-1.52s;animation-duration:2.4s"/><circle class="star" cx="367" cy="233" r="0.8" fill="#fff" style="animation-delay:-2.64s;animation-duration:3.1s"/><circle class="star" cx="171" cy="120" r="1.3" fill="#fff" style="animation-delay:-1.84s;animation-duration:5.0s"/><circle class="star" cx="679" cy="143" r="0.8" fill="#fff" style="animation-delay:-2.00s;animation-duration:3.7s"/><circle class="star" cx="689" cy="34" r="1" fill="#fff" style="animation-delay:-0.79s;animation-duration:4.7s"/><circle class="star" cx="770" cy="149" r="1" fill="#fff" style="animation-delay:-0.82s;animation-duration:3.8s"/><circle class="star" cx="744" cy="95" r="1" fill="#fff" style="animation-delay:-2.06s;animation-duration:4.6s"/>
+
+    <!-- perspective grid -->
+    <g clip-path="url(#floor)" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1">
+      <line x1="450.0" y1="250" x2="-630.0" y2="380" /><line x1="450.0" y1="250" x2="-540.0" y2="380" /><line x1="450.0" y1="250" x2="-450.0" y2="380" /><line x1="450.0" y1="250" x2="-360.0" y2="380" /><line x1="450.0" y1="250" x2="-270.0" y2="380" /><line x1="450.0" y1="250" x2="-180.0" y2="380" /><line x1="450.0" y1="250" x2="-90.0" y2="380" /><line x1="450.0" y1="250" x2="0.0" y2="380" /><line x1="450.0" y1="250" x2="90.0" y2="380" /><line x1="450.0" y1="250" x2="180.0" y2="380" /><line x1="450.0" y1="250" x2="270.0" y2="380" /><line x1="450.0" y1="250" x2="360.0" y2="380" /><line x1="450.0" y1="250" x2="450.0" y2="380" /><line x1="450.0" y1="250" x2="540.0" y2="380" /><line x1="450.0" y1="250" x2="630.0" y2="380" /><line x1="450.0" y1="250" x2="720.0" y2="380" /><line x1="450.0" y1="250" x2="810.0" y2="380" /><line x1="450.0" y1="250" x2="900.0" y2="380" /><line x1="450.0" y1="250" x2="990.0" y2="380" /><line x1="450.0" y1="250" x2="1080.0" y2="380" /><line x1="450.0" y1="250" x2="1170.0" y2="380" /><line x1="450.0" y1="250" x2="1260.0" y2="380" /><line x1="450.0" y1="250" x2="1350.0" y2="380" /><line x1="450.0" y1="250" x2="1440.0" y2="380" /><line x1="450.0" y1="250" x2="1530.0" y2="380" />
+      <line x1="0" x2="900" y1="250" y2="250">
+        <animate attributeName="y1" values="250;380" dur="4s" begin="-0.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+        <animate attributeName="y2" values="250;380" dur="4s" begin="-0.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+      </line>
+      <line x1="0" x2="900" y1="250" y2="250">
+        <animate attributeName="y1" values="250;380" dur="4s" begin="-0.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+        <animate attributeName="y2" values="250;380" dur="4s" begin="-0.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+      </line>
+      <line x1="0" x2="900" y1="250" y2="250">
+        <animate attributeName="y1" values="250;380" dur="4s" begin="-1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+        <animate attributeName="y2" values="250;380" dur="4s" begin="-1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+      </line>
+      <line x1="0" x2="900" y1="250" y2="250">
+        <animate attributeName="y1" values="250;380" dur="4s" begin="-2.4000000000000004s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+        <animate attributeName="y2" values="250;380" dur="4s" begin="-2.4000000000000004s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+      </line>
+      <line x1="0" x2="900" y1="250" y2="250">
+        <animate attributeName="y1" values="250;380" dur="4s" begin="-3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+        <animate attributeName="y2" values="250;380" dur="4s" begin="-3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
+      </line>
+    </g>
+    <rect y="250" width="900" height="60" fill="url(#fade)"/>
+    <line x1="0" x2="900" y1="250" y2="250" stroke="url(#hline)" stroke-width="1.5" opacity="0.8"/>
+
+    <text x="760" y="80" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" fill="#38bdf8" opacity="0.55" style="animation: drift 7s ease-in-out 0s infinite">&lt;/&gt;</text><text x="640" y="60" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#a78bfa" opacity="0.55" style="animation: drift 9s ease-in-out -1s infinite">{ }</text><text x="820" y="170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="18" fill="#f472b6" opacity="0.55" style="animation: drift 8s ease-in-out -2s infinite">=&gt;</text><text x="700" y="150" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" fill="#38bdf8" opacity="0.55" style="animation: drift 11s ease-in-out -3s infinite">( )</text><text x="600" y="130" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#fbbf24" opacity="0.55" style="animation: drift 10s ease-in-out -4s infinite">#</text><text x="860" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#4ade80" opacity="0.55" style="animation: drift 6s ease-in-out -5s infinite">;</text>
+
+    <!-- availability pill -->
+    <g class="rise">
+      <rect x="62" y="40" width="190" height="30" rx="15" fill="#0f172a" stroke="#1e293b"/>
+      <circle class="ring" cx="82" cy="55" r="4" fill="none" stroke="#4ade80" stroke-width="2"/>
+      <circle cx="82" cy="55" r="4" fill="#4ade80"/>
+      <text x="96" y="60" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Available for projects</text>
+    </g>
+
+    <!-- name -->
+    <g class="rise" style="animation-delay:.15s">
+      <text x="58" y="150" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="url(#name)" filter="url(#glow)" opacity="0.6">Natan Souza</text>
+      <text x="58" y="150" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="url(#name)" letter-spacing="-1">Natan Souza</text>
+      <text x="58" y="150" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="#38bdf8" letter-spacing="-1" class="g1" clip-path="url(#gl1)" opacity=".9">Natan Souza</text>
+      <text x="58" y="150" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="#f472b6" letter-spacing="-1" class="g2" clip-path="url(#gl2)" opacity=".9">Natan Souza</text>
+    </g>
+
+    <!-- typed roles -->
+    <g class="rise" style="animation-delay:.3s">
+      <text x="40" y="224" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#38bdf8">&gt;</text>
+      
+      <clipPath id="role0"><rect x="62" y="196" height="40" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;322;322;0;0" keyTimes="0;0.0000;0.0875;0.2313;0.2469;1"/>
+      </rect></clipPath>
+      <text x="62" y="224" clip-path="url(#role0)" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e2e8f0">Full Stack Web Developer</text>
+      <clipPath id="role1"><rect x="62" y="196" height="40" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;348;348;0;0" keyTimes="0;0.2500;0.3375;0.4813;0.4969;1"/>
+      </rect></clipPath>
+      <text x="62" y="224" clip-path="url(#role1)" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e2e8f0">I build websites that sell</text>
+      <clipPath id="role2"><rect x="62" y="196" height="40" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;375;375;0;0" keyTimes="0;0.5000;0.5875;0.7312;0.7469;1"/>
+      </rect></clipPath>
+      <text x="62" y="224" clip-path="url(#role2)" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e2e8f0">React . PHP . Python . MySQL</text>
+      <clipPath id="role3"><rect x="62" y="196" height="40" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;335;335;0;0" keyTimes="0;0.7500;0.8375;0.9812;0.9969;1"/>
+      </rect></clipPath>
+      <text x="62" y="224" clip-path="url(#role3)" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#e2e8f0">Available for remote work</text>
+    </g>
+
+    <text x="62" y="350" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" class="rise" style="animation-delay:.5s">// Brazil . UTC-4 . English-speaking clients worldwide</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="379" rx="20" fill="none" stroke="#1e293b"/>
+</svg>

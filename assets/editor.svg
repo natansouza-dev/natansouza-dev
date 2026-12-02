@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Animated code editor building a website with a live preview">
+  <title>From code to a live website</title>
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect"><stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/><stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect width="900" height="420" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0 16 a16 16 0 0 1 16 -16 h868 a16 16 0 0 1 16 16 v24 h-900 z" fill="#161b22"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+  <rect x="90" y="8" width="96" height="32" fill="#0d1117"/>
+  <text x="104" y="29" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#e2e8f0">Hero.jsx</text>
+  <rect x="90" y="38" width="96" height="2" fill="#38bdf8"/>
+  <text x="876" y="29" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#64748b">npm run dev  .  localhost:3000</text>
+  <line x1="480" y1="40" x2="480" y2="420" stroke="#30363d"/>
+  
+      <text x="26" y="92" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">1</text>
+      <clipPath id="ln0"><rect x="58" y="74" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;275;275;0" keyTimes="0;0.0375;0.0935;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="92" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln0)"><tspan fill="#a78bfa">export default function </tspan><tspan fill="#38bdf8">Hero</tspan><tspan fill="#e2e8f0">() {</tspan></text>
+      <text x="26" y="118" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">2</text>
+      <clipPath id="ln1"><rect x="58" y="100" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;90;90;0" keyTimes="0;0.1048;0.1223;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="118" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln1)"><tspan fill="#a78bfa">  return </tspan><tspan fill="#e2e8f0">(</tspan></text>
+      <text x="26" y="144" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">3</text>
+      <clipPath id="ln2"><rect x="58" y="126" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;258;258;0" keyTimes="0;0.1335;0.1860;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="144" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln2)"><tspan fill="#e2e8f0">    &lt;</tspan><tspan fill="#f472b6">section </tspan><tspan fill="#fbbf24">className</tspan><tspan fill="#e2e8f0">=</tspan><tspan fill="#4ade80">&quot;hero&quot;</tspan><tspan fill="#e2e8f0">&gt;</tspan></text>
+      <text x="26" y="170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">4</text>
+      <clipPath id="ln3"><rect x="58" y="152" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;115;115;0" keyTimes="0;0.1973;0.2200;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln3)"><tspan fill="#e2e8f0">      &lt;</tspan><tspan fill="#f472b6">nav</tspan><tspan fill="#e2e8f0"> /&gt;</tspan></text>
+      <text x="26" y="196" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">5</text>
+      <clipPath id="ln4"><rect x="58" y="178" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;317;317;0" keyTimes="0;0.2313;0.2960;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="196" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln4)"><tspan fill="#e2e8f0">      &lt;</tspan><tspan fill="#f472b6">h1</tspan><tspan fill="#e2e8f0">&gt;Your business, online.&lt;/</tspan><tspan fill="#f472b6">h1</tspan><tspan fill="#e2e8f0">&gt;</tspan></text>
+      <text x="26" y="222" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">6</text>
+      <clipPath id="ln5"><rect x="58" y="204" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;342;342;0" keyTimes="0;0.3073;0.3773;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="222" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln5)"><tspan fill="#e2e8f0">      &lt;</tspan><tspan fill="#f472b6">p</tspan><tspan fill="#e2e8f0">&gt;Fast. Modern. Mobile-first.&lt;/</tspan><tspan fill="#f472b6">p</tspan><tspan fill="#e2e8f0">&gt;</tspan></text>
+      <text x="26" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">7</text>
+      <clipPath id="ln6"><rect x="58" y="230" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;292;292;0" keyTimes="0;0.3885;0.4480;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln6)"><tspan fill="#e2e8f0">      &lt;</tspan><tspan fill="#f472b6">Button</tspan><tspan fill="#e2e8f0">&gt;Get a quote&lt;/</tspan><tspan fill="#f472b6">Button</tspan><tspan fill="#e2e8f0">&gt;</tspan></text>
+      <text x="26" y="274" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">8</text>
+      <clipPath id="ln7"><rect x="58" y="256" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;124;124;0" keyTimes="0;0.4593;0.4838;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="274" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln7)"><tspan fill="#e2e8f0">    &lt;/</tspan><tspan fill="#f472b6">section</tspan><tspan fill="#e2e8f0">&gt;</tspan></text>
+      <text x="26" y="300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">9</text>
+      <clipPath id="ln8"><rect x="58" y="282" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;40;40;0" keyTimes="0;0.4950;0.5106;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln8)"><tspan fill="#e2e8f0">  );</tspan></text>
+      <text x="26" y="326" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#64748b" text-anchor="end" dx="12">10</text>
+      <clipPath id="ln9"><rect x="58" y="308" height="26" width="0">
+        <animate attributeName="width" dur="16s" repeatCount="indefinite"
+          values="0;0;14;14;0" keyTimes="0;0.5219;0.5375;0.9250;1"/>
+      </rect></clipPath>
+      <text x="58" y="326" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" xml:space="preserve" clip-path="url(#ln9)"><tspan fill="#e2e8f0">}</tspan></text>
+  
+    <g>
+      <rect x="500" y="60" width="370" height="330" rx="12" fill="#0b1222" stroke="#1e293b"/>
+      <rect x="514" y="72" width="342" height="22" rx="11" fill="#111a2e"/>
+      <text x="530" y="87" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#64748b">https://your-business.com</text>
+      <circle cx="840" cy="83" r="4" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.5738;0.5956;0.9250;1"/></circle>
+
+      <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.1860;0.2079;0.9250;1"/>
+        <rect x="514" y="106" width="342" height="270" rx="10" fill="url(#heroBg)"/>
+      </g>
+      <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2200;0.2419;0.9250;1"/>
+        <rect x="530" y="122" width="54" height="10" rx="5" fill="#e2e8f0" opacity="0.9"/>
+        <rect x="720" y="124" width="30" height="6" rx="3" fill="#64748b"/>
+        <rect x="760" y="124" width="30" height="6" rx="3" fill="#64748b"/>
+        <rect x="800" y="124" width="30" height="6" rx="3" fill="#64748b"/>
+      </g>
+      <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2960;0.3179;0.9250;1"/>
+        <text x="530" y="200" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#e2e8f0">Your business,</text>
+        <text x="530" y="234" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="url(#name)">online.</text>
+      </g>
+      <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.3773;0.3991;0.9250;1"/>
+        <text x="530" y="264" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="14" fill="#64748b">Fast. Modern. Mobile-first.</text>
+      </g>
+      <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.4480;0.4699;0.9250;1"/>
+        <rect x="530" y="286" width="124" height="38" rx="19" fill="url(#name)"/>
+        <rect x="530" y="286" width="124" height="38" rx="19" fill="none" stroke="#a78bfa" stroke-width="2">
+          <animate attributeName="stroke-opacity" values="0.8;0;0.8" dur="1.6s" repeatCount="indefinite"/>
+        </rect>
+        <text x="592" y="310" text-anchor="middle" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0b1020">Get a quote</text>
+      </g>
+      <!-- deploy toast -->
+      <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.5738;0.5956;0.9250;1"/>
+        <rect x="670" y="340" width="186" height="34" rx="8" fill="#052e1a" stroke="#4ade80" stroke-opacity="0.6"/>
+        <path d="M684 357 l5 5 l9 -10" stroke="#4ade80" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="706" y="362" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#4ade80">Deployed to production</text>
+      </g>
+    </g>
+</svg>

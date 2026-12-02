@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Boot sequence loading Natan's developer profile">
+  <title>Booting</title>
+  <defs><linearGradient id="bar" gradientUnits="userSpaceOnUse" x1="380" y1="0" x2="580" y2="0"><stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient></defs>
+  <style>
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(360px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .cursor { animation: blink 1s step-end infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="900" height="360" rx="16" fill="#05070d" stroke="#1e293b"/>
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14">
+    <text x="30" y="46" fill="#38bdf8" font-weight="700">NATAN.OS</text>
+    <text x="112" y="46" fill="#64748b">v2.0 . booting developer environment</text>
+    
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.0727;0.0818;0.9545;1"/>
+      <text x="30" y="92" fill="#64748b">[</text>
+      <text x="40" y="92" fill="#fbbf24">
+        <animate attributeName="fill" dur="11s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#4ade80;#4ade80" keyTimes="0;0.1545;0.1555;1" calcMode="discrete"/>
+        <tspan>..</tspan></text>
+      <text x="40" y="92" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.1545;0.1555;1" calcMode="discrete"/>OK</text>
+      <text x="64" y="92" fill="#64748b">]</text>
+      <text x="86" y="92" fill="#e2e8f0">Loading developer profile</text>
+      <rect x="380" y="81" width="200" height="12" rx="6" fill="#111827" stroke="#1e293b"/>
+      <rect x="380" y="81" width="0" height="12" rx="6" fill="url(#bar)">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.0727;0.1545;0.9545;1"/>
+      </rect>
+      <text x="600" y="92" fill="#a78bfa">natan.souza</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.1727;0.1818;0.9545;1"/>
+      <text x="30" y="126" fill="#64748b">[</text>
+      <text x="40" y="126" fill="#fbbf24">
+        <animate attributeName="fill" dur="11s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#4ade80;#4ade80" keyTimes="0;0.2545;0.2555;1" calcMode="discrete"/>
+        <tspan>..</tspan></text>
+      <text x="40" y="126" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2545;0.2555;1" calcMode="discrete"/>OK</text>
+      <text x="64" y="126" fill="#64748b">]</text>
+      <text x="86" y="126" fill="#e2e8f0">Mounting front-end</text>
+      <rect x="380" y="115" width="200" height="12" rx="6" fill="#111827" stroke="#1e293b"/>
+      <rect x="380" y="115" width="0" height="12" rx="6" fill="url(#bar)">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.1727;0.2545;0.9545;1"/>
+      </rect>
+      <text x="600" y="126" fill="#a78bfa">React . JavaScript . HTML . CSS</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2727;0.2818;0.9545;1"/>
+      <text x="30" y="160" fill="#64748b">[</text>
+      <text x="40" y="160" fill="#fbbf24">
+        <animate attributeName="fill" dur="11s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#4ade80;#4ade80" keyTimes="0;0.3545;0.3555;1" calcMode="discrete"/>
+        <tspan>..</tspan></text>
+      <text x="40" y="160" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3545;0.3555;1" calcMode="discrete"/>OK</text>
+      <text x="64" y="160" fill="#64748b">]</text>
+      <text x="86" y="160" fill="#e2e8f0">Starting back-end services</text>
+      <rect x="380" y="149" width="200" height="12" rx="6" fill="#111827" stroke="#1e293b"/>
+      <rect x="380" y="149" width="0" height="12" rx="6" fill="url(#bar)">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.2727;0.3545;0.9545;1"/>
+      </rect>
+      <text x="600" y="160" fill="#a78bfa">PHP . Python</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.3727;0.3818;0.9545;1"/>
+      <text x="30" y="194" fill="#64748b">[</text>
+      <text x="40" y="194" fill="#fbbf24">
+        <animate attributeName="fill" dur="11s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#4ade80;#4ade80" keyTimes="0;0.4545;0.4555;1" calcMode="discrete"/>
+        <tspan>..</tspan></text>
+      <text x="40" y="194" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4545;0.4555;1" calcMode="discrete"/>OK</text>
+      <text x="64" y="194" fill="#64748b">]</text>
+      <text x="86" y="194" fill="#e2e8f0">Connecting database</text>
+      <rect x="380" y="183" width="200" height="12" rx="6" fill="#111827" stroke="#1e293b"/>
+      <rect x="380" y="183" width="0" height="12" rx="6" fill="url(#bar)">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.3727;0.4545;0.9545;1"/>
+      </rect>
+      <text x="600" y="194" fill="#a78bfa">MySQL</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.4727;0.4818;0.9545;1"/>
+      <text x="30" y="228" fill="#64748b">[</text>
+      <text x="40" y="228" fill="#fbbf24">
+        <animate attributeName="fill" dur="11s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#4ade80;#4ade80" keyTimes="0;0.5545;0.5555;1" calcMode="discrete"/>
+        <tspan>..</tspan></text>
+      <text x="40" y="228" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.5545;0.5555;1" calcMode="discrete"/>OK</text>
+      <text x="64" y="228" fill="#64748b">]</text>
+      <text x="86" y="228" fill="#e2e8f0">Checking availability</text>
+      <rect x="380" y="217" width="200" height="12" rx="6" fill="#111827" stroke="#1e293b"/>
+      <rect x="380" y="217" width="0" height="12" rx="6" fill="url(#bar)">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.4727;0.5545;0.9545;1"/>
+      </rect>
+      <text x="600" y="228" fill="#a78bfa">open to remote work</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.5727;0.5818;0.9545;1"/>
+      <text x="30" y="262" fill="#64748b">[</text>
+      <text x="40" y="262" fill="#fbbf24">
+        <animate attributeName="fill" dur="11s" repeatCount="indefinite" values="#fbbf24;#fbbf24;#4ade80;#4ade80" keyTimes="0;0.6545;0.6555;1" calcMode="discrete"/>
+        <tspan>..</tspan></text>
+      <text x="40" y="262" fill="#4ade80" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.6545;0.6555;1" calcMode="discrete"/>OK</text>
+      <text x="64" y="262" fill="#64748b">]</text>
+      <text x="86" y="262" fill="#e2e8f0">Syncing time zone</text>
+      <rect x="380" y="251" width="200" height="12" rx="6" fill="#111827" stroke="#1e293b"/>
+      <rect x="380" y="251" width="0" height="12" rx="6" fill="url(#bar)">
+        <animate attributeName="width" dur="11s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.5727;0.6545;0.9545;1"/>
+      </rect>
+      <text x="600" y="262" fill="#a78bfa">UTC-4 / US hours overlap</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.6909;0.7000;0.9545;1"/>
+      <text x="30" y="306" fill="#4ade80" font-weight="700">READY.</text>
+      <text x="96" y="306" fill="#e2e8f0">Let's build your website.</text>
+      <rect x="300" y="292" width="9" height="17" fill="#e2e8f0" class="cursor"/>
+    </g>
+  </g>
+  <rect class="scan" x="0" y="0" width="900" height="40" fill="#38bdf8" opacity="0.05"/>
+</svg>
