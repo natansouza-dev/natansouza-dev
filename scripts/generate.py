@@ -18,6 +18,7 @@ SANS = "-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif"
 # Shared palette
 BG = "#070b17"
 CYAN, VIOLET, PINK, GREEN, AMBER = "#38bdf8", "#a78bfa", "#f472b6", "#4ade80", "#fbbf24"
+LIME = "#c6f432"  # matches the green bug in the avatar
 TEXT, MUTED, BORDER = "#e2e8f0", "#64748b", "#1e293b"
 
 REDUCED_MOTION = "@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }"
@@ -95,16 +96,23 @@ def hero():
         <animate attributeName="y2" values="{HORIZON};{H}" dur="4s" begin="-{k * 0.8}s" repeatCount="indefinite" calcMode="spline" keySplines="0.6 0 1 1" keyTimes="0;1"/>
       </line>""" for k in range(5))
 
-    glyphs = [("&lt;/&gt;", 760, 80, 26, CYAN, 7), ("{ }", 640, 60, 20, VIOLET, 9),
-              ("=&gt;", 820, 170, 18, PINK, 8), ("( )", 700, 150, 16, CYAN, 11),
-              ("#", 600, 130, 22, AMBER, 10), (";", 860, 70, 22, GREEN, 6)]
+    glyphs = [("&lt;/&gt;", 560, 70, 22, CYAN, 7), ("{ }", 600, 200, 18, VIOLET, 9),
+              ("=&gt;", 862, 230, 18, PINK, 8), ("( )", 868, 60, 16, CYAN, 11),
+              ("#", 540, 150, 20, AMBER, 10), (";", 610, 120, 22, GREEN, 6)]
     floating = "".join(
         f'<text x="{x}" y="{y}" font-family="{MONO}" font-size="{s}" fill="{c}" opacity="0.55" '
         f'style="animation: drift {d}s ease-in-out {-i}s infinite">{g}</text>'
         for i, (g, x, y, s, c, d) in enumerate(glyphs)
     )
 
-    import random
+    import random, base64
+    AX, AY, AR = 742, 150, 96
+    # GitHub does not load external images inside an SVG, so the photo is embedded as base64.
+    from io import BytesIO
+    from PIL import Image
+    buf = BytesIO()
+    Image.open(OUT / "avatar.jpg").convert("RGB").resize((420, 420), Image.LANCZOS).save(buf, "JPEG", quality=84)
+    AVATAR = base64.b64encode(buf.getvalue()).decode()
     rnd = random.Random(42)
     stars = "".join(
         f'<circle class="star" cx="{rnd.randint(10, W - 10)}" cy="{rnd.randint(8, HORIZON - 10)}" r="{rnd.choice([0.8, 1, 1.3, 1.6])}" '
@@ -124,6 +132,8 @@ def hero():
     <clipPath id="frame"><rect width="{W}" height="{H}" rx="20"/></clipPath>
     <clipPath id="gl1"><rect x="0" y="100" width="900" height="12"><animate attributeName="y" values="100;128;92;140;110;100" dur="3s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
     <clipPath id="gl2"><rect x="0" y="120" width="900" height="9"><animate attributeName="y" values="132;96;118;104;138;132" dur="2.6s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>
+    <clipPath id="avatarClip"><circle cx="{AX}" cy="{AY}" r="{AR}"/></clipPath>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{LIME}"/><stop offset="50%" stop-color="{VIOLET}"/><stop offset="100%" stop-color="{CYAN}"/></linearGradient>
     <clipPath id="floor"><rect y="{HORIZON}" width="{W}" height="{H - HORIZON}"/></clipPath>
   </defs>
   <style>
@@ -167,6 +177,25 @@ def hero():
     <line x1="0" x2="{W}" y1="{HORIZON}" y2="{HORIZON}" stroke="url(#hline)" stroke-width="1.5" opacity="0.8"/>
 
     {floating}
+
+    <!-- avatar with spinning ring -->
+    <g class="rise" style="animation-delay:.25s">
+      <circle cx="{AX}" cy="{AY}" r="{AR + 26}" fill="{VIOLET}" opacity="0.25" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.15;0.4;0.15" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="{AX}" cy="{AY}" r="{AR + 12}" fill="none" stroke="url(#ring)" stroke-width="4" stroke-dasharray="60 18 8 18" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 {AX} {AY}" to="360 {AX} {AY}" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="{AX}" cy="{AY}" r="{AR + 22}" fill="none" stroke="{LIME}" stroke-width="1.5" stroke-dasharray="2 10" opacity="0.7">
+        <animateTransform attributeName="transform" type="rotate" from="360 {AX} {AY}" to="0 {AX} {AY}" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <image href="data:image/jpeg;base64,{AVATAR}" x="{AX - AR}" y="{AY - AR}" width="{AR * 2}" height="{AR * 2}" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
+      <circle cx="{AX}" cy="{AY}" r="{AR}" fill="none" stroke="{BG}" stroke-width="3"/>
+      <!-- little pixel sparks echoing the bug in the photo -->
+      <rect x="{AX + AR - 4}" y="{AY - AR + 8}" width="8" height="8" fill="{LIME}"><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="{AX + AR + 14}" y="{AY - AR + 30}" width="6" height="6" fill="{VIOLET}"><animate attributeName="opacity" values="1;0;1" dur="2.2s" repeatCount="indefinite"/></rect>
+      <rect x="{AX - AR - 18}" y="{AY + AR - 30}" width="6" height="6" fill="{LIME}"><animate attributeName="opacity" values="0;1;0" dur="1.9s" begin="-.6s" repeatCount="indefinite"/></rect>
+    </g>
 
     <!-- availability pill -->
     <g class="rise">
