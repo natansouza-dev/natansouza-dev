@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Services: business websites, landing pages, web systems and redesigns">
+  <title>What I can build for you</title>
+  <style>
+    .card { animation: up .8s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .draw { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 2.4s ease-in-out infinite alternate; }
+    @keyframes draw { 0%, 15% { stroke-dashoffset: 100; } 70%, 100% { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  
+  <g class="card" style="animation-delay:0.0s">
+    <rect x="1" y="1" width="214" height="248" rx="16" fill="#0b1020" stroke="url(#border0)" stroke-width="1.5"/>
+    <linearGradient id="border0" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/><stop offset="50%" stop-color="#1e293b"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <circle cx="52" cy="64" r="34" fill="#38bdf8" fill-opacity="0.08"/>
+    <path transform="translate(52 64)" d="M-22 -16 h44 v32 h-44 z M-22 -8 h44 M-16 -12 h2 M-10 -12 h2 M-14 0 h20 M-14 7 h12" fill="none" stroke="#38bdf8" stroke-width="2.6"
+      stroke-linecap="round" stroke-linejoin="round" pathLength="100" class="draw" style="animation-delay:0.3s"/>
+    <text x="22" y="136" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Business Website</text>
+    <text x="22" y="164" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">Up to 5 pages, mobile-friendly,</text>
+    <text x="22" y="183" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">contact form, Maps, basic SEO</text>
+    <rect x="22" y="208" width="44" height="4" rx="2" fill="#38bdf8">
+      <animate attributeName="width" values="44;172;44" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="card" style="animation-delay:0.35s">
+    <rect x="229" y="1" width="214" height="248" rx="16" fill="#0b1020" stroke="url(#border1)" stroke-width="1.5"/>
+    <linearGradient id="border1" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.9"/><stop offset="50%" stop-color="#1e293b"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0.4"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <circle cx="280" cy="64" r="34" fill="#a78bfa" fill-opacity="0.08"/>
+    <path transform="translate(280 64)" d="M0 -20 a20 20 0 1 0 0.01 0 M0 -11 a11 11 0 1 0 0.01 0 M0 -3 a3 3 0 1 0 0.01 0" fill="none" stroke="#a78bfa" stroke-width="2.6"
+      stroke-linecap="round" stroke-linejoin="round" pathLength="100" class="draw" style="animation-delay:0.6499999999999999s"/>
+    <text x="250" y="136" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Landing Page</text>
+    <text x="250" y="164" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">One page built to convert</text>
+    <text x="250" y="183" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">visitors into customers</text>
+    <rect x="250" y="208" width="44" height="4" rx="2" fill="#a78bfa">
+      <animate attributeName="width" values="44;172;44" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="card" style="animation-delay:0.7s">
+    <rect x="457" y="1" width="214" height="248" rx="16" fill="#0b1020" stroke="url(#border2)" stroke-width="1.5"/>
+    <linearGradient id="border2" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.9"/><stop offset="50%" stop-color="#1e293b"/><stop offset="100%" stop-color="#f472b6" stop-opacity="0.4"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <circle cx="508" cy="64" r="34" fill="#f472b6" fill-opacity="0.08"/>
+    <path transform="translate(508 64)" d="M-20 18 h40 M-14 18 v-14 M-4 18 v-26 M6 18 v-18 M16 18 v-30" fill="none" stroke="#f472b6" stroke-width="2.6"
+      stroke-linecap="round" stroke-linejoin="round" pathLength="100" class="draw" style="animation-delay:1.0s"/>
+    <text x="478" y="136" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Web System</text>
+    <text x="478" y="164" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">Booking, registration,</text>
+    <text x="478" y="183" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">dashboards and admin panels</text>
+    <rect x="478" y="208" width="44" height="4" rx="2" fill="#f472b6">
+      <animate attributeName="width" values="44;172;44" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="card" style="animation-delay:1.0499999999999998s">
+    <rect x="685" y="1" width="214" height="248" rx="16" fill="#0b1020" stroke="url(#border3)" stroke-width="1.5"/>
+    <linearGradient id="border3" x1="0" y1="0" x2="1" y2="1" spreadMethod="reflect">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.9"/><stop offset="50%" stop-color="#1e293b"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0.4"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="11s" repeatCount="indefinite"/>
+    </linearGradient>
+    <circle cx="736" cy="64" r="34" fill="#fbbf24" fill-opacity="0.08"/>
+    <path transform="translate(736 64)" d="M16 -8 a18 18 0 1 0 2 12 M16 -8 v-10 M16 -8 h-10" fill="none" stroke="#fbbf24" stroke-width="2.6"
+      stroke-linecap="round" stroke-linejoin="round" pathLength="100" class="draw" style="animation-delay:1.3499999999999999s"/>
+    <text x="706" y="136" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Redesign</text>
+    <text x="706" y="164" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">A fresh, fast, modern look</text>
+    <text x="706" y="183" font-family="-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif" font-size="12.5" fill="#64748b">for an outdated website</text>
+    <rect x="706" y="208" width="44" height="4" rx="2" fill="#fbbf24">
+      <animate attributeName="width" values="44;172;44" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
